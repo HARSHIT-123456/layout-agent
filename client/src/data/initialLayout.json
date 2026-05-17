@@ -1,0 +1,56 @@
+{
+  "rootNodes": ["artboard"],
+  "nodes": {
+    "artboard": {
+      "id": "artboard",
+      "type": "artboard",
+      "width": 1080,
+      "height": 1080,
+      "children": ["headline", "product"]
+    },
+
+    "headline": {
+      "id": "headline",
+      "type": "text",
+      "name": "Headline",
+      "x": 100,
+      "y": 100,
+      "width": 400,
+      "height": 100,
+
+      "nx": 0.1,
+      "ny": 0.1,
+      "nw": 0.4,
+      "nh": 0.1,
+
+      "data": {
+        "content": "Big Sale Today"
+      },
+
+      "style": {
+        "fontSize": 40,
+        "color": "#000000"
+      }
+    },
+
+    "product": {
+      "id": "product",
+      "type": "shape",
+      "name": "Product",
+
+      "x": 300,
+      "y": 300,
+      "width": 400,
+      "height": 400,
+
+      "nx": 0.3,
+      "ny": 0.3,
+      "nw": 0.4,
+      "nh": 0.4,
+
+      "style": {
+        "background": "#3b82f6"
+      }
+    }
+  }
+}
